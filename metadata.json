@@ -1,0 +1,6 @@
+{
+  "name": "CalisNLP Studio",
+  "description": "Workbench chatbot AI Agen NLP berbasis Deep Learning khusus bidang Penelitian (Riset Kampus) pada ekosistem Agentic Campus, lengkap dengan intents.json dan ekspor Google Colab (.ipynb).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
